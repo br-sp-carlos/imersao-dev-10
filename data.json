@@ -1,0 +1,50 @@
+[
+    {
+        "nome": "JavaScript",
+        "descrição": "JavaScript é uma linguagem de programação leve, interpretada e orientada a objetos, amplamente utilizada para desenvolvimento web.",
+        "ano": 1995,
+        "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+    },
+    {
+        "nome": "Python",
+        "descrição": "Python é uma linguagem de programação de alto nível, interpretada e de propósito geral, conhecida por sua legibilidade e simplicidade.",
+        "ano": 1991,
+        "link": "https://www.python.org/"
+    },
+    {
+        "nome": "TypeScript",
+        "descrição": "TypeScript é um superset do JavaScript que adiciona tipagem estática opcional e ferramentas para desenvolvimento em larga escala.",
+        "ano": 2012,
+        "link": "https://www.typescriptlang.org/"
+    },
+    {
+        "nome": "Rust",
+        "descrição": "Rust é uma linguagem focada em segurança de memória e concorrência sem data races, com desempenho comparável ao C/C++.",
+        "ano": 2010,
+        "link": "https://www.rust-lang.org/"
+    },
+    {
+        "nome": "Go",
+        "descrição": "Go (Golang) é uma linguagem simples e eficiente criada pelo Google, com suporte nativo à concorrência e compilação rápida.",
+        "ano": 2009,
+        "link": "https://golang.org/"
+    },
+    {
+        "nome": "Kotlin",
+        "descrição": "Kotlin é uma linguagem concisa e interoperável com Java, oficialmente suportada para desenvolvimento Android.",
+        "ano": 2011,
+        "link": "https://kotlinlang.org/"
+    },
+    {
+        "nome": "C#",
+        "descrição": "C# é uma linguagem desenvolvida pela Microsoft para a plataforma .NET, com recursos modernos de orientação a objetos.",
+        "ano": 2000,
+        "link": "https://docs.microsoft.com/dotnet/csharp/"
+    },
+    {
+        "nome": "Ruby",
+        "descrição": "Ruby é uma linguagem dinâmica, focada em produtividade e sintaxe elegante; popularizada pelo framework Rails.",
+        "ano": 1995,
+        "link": "https://www.ruby-lang.org/pt/"
+    }
+]

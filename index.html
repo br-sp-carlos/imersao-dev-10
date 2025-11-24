@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base de Conhecimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Bem-vindo à Base de Conhecimento</h1>
+        <div>
+            <input id="search-input" type="text" placeholder="Digite uma linguagem de programação">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header>
+    <main>
+        <section class="card-container">
+            <article class="card">
+                <!-- <h2>JavaScript</h2>
+                <p><strong>Resumo:</strong> JavaScript é uma linguagem de programação.
+                </p>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank"
+                    rel="noopener noreferrer">Ler mais</a> -->
+            </article>
+
+            <article>
+                <h2>Python — Ciência de Dados</h2>
+                <p><strong>Resumo:</strong> Python oferece bibliotecas poderosas para análise de dados e aprendizado de
+                    máquina.</p>
+                <a href="https://docs.python.org/pt-br/3/">Ler mais</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">São Paulo, Brasil</div>
+        <ul class="footer-links">
+            <li><a href="https://github.com/guilhermeonrails">Github</a></li>
+            <li><a href="http://www.alura.com.br">Alura</a></li>
+        </ul>
+    </footer>
+    <!-- Script principal: carrega data.json, popula os cards e adiciona rel/target seguros -->
+    <script src="script.js"></script>
+</body>
+
+</html>
